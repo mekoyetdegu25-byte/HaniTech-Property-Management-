@@ -547,3 +547,60 @@ body.dark-mode input,body.dark-mode select,body.dark-mode textarea {
 
 /* HaniTech logo image sizing */
 .splash-logo img { width: 58px; height: 58px; object-fit: contain; border-radius: 50%; background: #fff; border: 2px solid var(--accent); padding: 3px; }
+
+
+/* LOGIN FOOTER PATCH */
+#loginScreen {
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 20px;
+}
+
+#loginScreen .login-box {
+  margin: auto auto 0;
+}
+
+.login-footer {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  margin: 0 auto auto;
+  padding-bottom: 12px;
+}
+
+.footer-tagline {
+  color: #1F242D;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.footer-powered {
+  color: #8E98A5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-powered span {
+  color: #E6B928;
+  font-weight: 800;
+}
+
+body.dark-mode .footer-tagline {
+  color: #F4F6F9;
+}
+
+
+.footer-amharic {
+  color: #1F242D;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  margin: 8px 0 18px;
+  line-height: 1.8;
+}
+
+body.dark-mode .footer-amharic {
+  color: #F4F6F9;
+}
